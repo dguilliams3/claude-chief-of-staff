@@ -15,7 +15,7 @@
   "dependencies": {
     "@block65/webcrypto-web-push": "^1.0.2",
     "drizzle-orm": "^0.45.1",
-    "hono": "^4.13.3"
+    "hono": "^5.0.3"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20260821.1",
